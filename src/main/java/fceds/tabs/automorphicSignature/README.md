@@ -1,0 +1,1 @@
+论文:2010-Abe_Structure-Preserving Signatures and commitments to group elements
